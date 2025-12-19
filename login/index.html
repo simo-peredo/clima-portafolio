@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ingreso de Usuarios</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" >
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" >
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <main class="auth container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6 col-lg-5">
+
+                <h1 class="auth__title text-center mb-4">
+                    Acceso
+                </h1>
+
+                <!-- Tabs -->
+                <div class="auth__tabs mb-4">
+                    <button class="auth__tab auth__tab--active" id="btnLogin">
+                        Ingresar
+                    </button>
+                    <button class="auth__tab" id="btnRegister">
+                        Registrarse
+                    </button>
+                </div>
+
+                <!-- LOGIN -->
+                <form class="auth__form auth__form--active" id="loginForm">
+                    <input 
+                        type="email"
+                        class="auth__input"
+                        placeholder="Email"
+                        required
+                    >
+                    <input 
+                        type="password"
+                        class="auth__input"
+                        placeholder="Contraseña"
+                        required
+                    >
+                    <button type="submit" class="auth__button">
+                        Ingresar
+                    </button>
+                </form>
+
+                <!-- REGISTER -->
+                <form class="auth__form" id="registerForm">
+                    <input 
+                        type="email"
+                        class="auth__input"
+                        placeholder="Email"
+                        required
+                    >
+                    <input 
+                        type="password"
+                        class="auth__input"
+                        placeholder="Contraseña"
+                        required
+                    >
+                    <button type="submit" class="auth__button">
+                        Crear cuenta
+                    </button>
+                </form>
+
+                <p class="auth__message text-center mt-3" id="authMessage"></p>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+</html>
